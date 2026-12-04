@@ -37,6 +37,6 @@ Key points to note:
 
 
 *THIS PROJECT IS STILL IN PROCESS 5/22/2013*
- **License:** [MIT License](LICENSE)  
+ **License:** [MIT License]([LICENSE](https://opensource.org/license/mit?utm_source=chatgpt.com))  
 </body>
 </html>
